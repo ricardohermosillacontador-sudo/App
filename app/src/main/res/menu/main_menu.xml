@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_mapa"
+        android:title="Mapa" />
+
+    <item
+        android:id="@+id/action_galeria"
+        android:title="Galería" />
+
+    <item
+        android:id="@+id/action_calendario"
+        android:title="Calendario" />
+
+    <item
+        android:id="@+id/action_docs"
+        android:title="Docs Android" />
+
+    <item
+        android:id="@+id/action_salir"
+        android:title="Salir" />
+</menu>

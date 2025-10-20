@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.devst.app-mergeDebugResources-36:/layout/activity_perfil.xml",
+        "source": "com.devst.app-main-39:/layout/activity_perfil.xml"
+    },
+    {
+        "merged": "com.devst.app-mergeDebugResources-36:/layout/activity_camara.xml",
+        "source": "com.devst.app-main-39:/layout/activity_camara.xml"
+    },
+    {
+        "merged": "com.devst.app-mergeDebugResources-36:/layout/activity_home.xml",
+        "source": "com.devst.app-main-39:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.devst.app-mergeDebugResources-36:/layout/activity_login.xml",
+        "source": "com.devst.app-main-39:/layout/activity_login.xml"
+    }
+]
